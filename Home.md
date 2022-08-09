@@ -53,5 +53,9 @@
 ## Consulting
 
 [DevOps consulting service](https://supportlobby.com/devops-consulting-services)
+[Digital Transformation service](http://supportlobby.com/digital-transformation)
+[Cloud managed services ](https://supportlobby.com/cloud-computing-support-services)
+[outsourced Hosting server management and server support](https://supportlobby.com/hosting-server-management)
+
 
 
